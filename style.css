@@ -1,0 +1,768 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Medium (500) */
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins SemiBold (600) */
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --white: #ffffff;
+  --off-white: #faf6ec;
+  --near-black: #343434;
+  --black: #000000;
+  --main-blue: #1c5596;
+  --light-gray: #595959;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-bold: 600;
+
+  --button-font: 0.75rem;
+  --small-font: 1rem;
+  --med-font: 1.25rem;
+  --large-font: 2rem;
+
+  --h1-lineh: 4rem;
+  --h2-lineh: 3rem;
+
+  --nav-font-size: 6vh;
+  --text-font-size-footer: 1rem;
+  --med-font-size-footer: 1.25rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  background-color: var(--white);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* FONT */
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+
+  /* MARGINS */
+}
+
+section {
+  width: 80%;
+  margin-inline: auto;
+  margin-block: 2rem;
+}
+
+p {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-regular);
+  font-size: 1.1rem;
+  color: var(--black);
+}
+
+.title {
+  color: var(--main-blue);
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: var(--h1-lineh);
+}
+
+h2 {
+  font-size: var(--large-font);
+  line-height: var(--h2-lineh);
+}
+
+.smallPText {
+  font-size: 0.9rem;
+}
+
+ol {
+  width: 90%;
+  margin-inline: auto;
+}
+
+/* TRANSITION */
+
+a,
+.btn {
+  transition: all 300ms ease;
+}
+
+/* DESKTOP NAV */
+
+.desktop-nav {
+  height: 15vh;
+}
+
+.b2 {
+  width: 50%;
+  height: auto;
+  margin-inline: auto;
+}
+
+nav,
+.nav-links {
+  display: flex;
+}
+
+nav {
+  justify-content: space-between;
+  align-items: center;
+  height: 12vh;
+  width: 70%;
+  margin-inline: auto;
+}
+
+nav a.current {
+  color: var(--light-gray);
+}
+
+.nav-links {
+  text-align: center;
+  gap: 2rem;
+  list-style: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-regular);
+  color: var(--black);
+}
+
+a {
+  display: inline-block; /* Enables transform: scale() */
+  transition:
+    transform 0.3s ease,
+    color 0.5s ease; /* Smooth animation */
+  color: var(--black);
+  text-decoration: none;
+}
+
+a:hover {
+  transform: scale(1.1);
+  color: var(--light-gray);
+}
+
+.logo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+  width: fit-content;
+}
+
+.footerRightIconFooter {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  width: fit-content;
+  gap: 1rem;
+}
+
+.logo-img {
+  height: 6vh; /* Set an explicit height (or width) */
+  width: fit-content; /* Maintains aspect ratio */
+}
+
+.logoText {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-bold);
+  color: var(--main-blue);
+  font-size: 4vh;
+}
+
+.flogoTextFooter {
+  font-size: 2vh;
+}
+
+/* HAMBURGER MENU */
+#hamburger-nav {
+  display: none; /* Switched to display: flex in your mobile media query */
+  justify-content: space-between; /* Pushes logo left and hamburger icon right */
+  align-items: center;
+  height: 15vh;
+  width: 80%;
+  margin-inline: auto;
+}
+
+.hamburger-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 25px;
+  width: 30px;
+  cursor: pointer;
+  position: relative;
+  z-index: 1001;
+}
+
+.hamburger-icon span {
+  width: 100%;
+  height: 4px;
+  background-color: var(--main-blue);
+  transition: all 0.3s ease-in-out;
+}
+
+.menu-links {
+  position: fixed;
+  left: 0;
+  right: 0;
+  width: 100%;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+  margin-top: 25px;
+  z-index: 1000;
+}
+
+.menu-links.open {
+  max-height: 300px;
+}
+
+.menu-links li {
+  list-style: none;
+}
+
+.menu-links a {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-regular);
+  color: var(--white);
+  font-size: 4vh;
+  background: var(--main-blue);
+  display: block;
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hamburger-to-X Animation */
+.hamburger-icon.open span:first-child {
+  transform: rotate(45deg) translate(7px, 7px);
+}
+
+.hamburger-icon.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-icon.open span:last-child {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+/* HERO */
+
+#hero {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 4rem;
+  margin-block: 11vh;
+}
+
+.heroImgDecals {
+  position: relative;
+  display: inline-block;
+  width: 350px; /* Or whatever width you are currently using for the hero image */
+  max-width: 100%;
+}
+
+.heroImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%; /* Ensures circular crop if the PNG isn't already transparent */
+}
+
+/* 2. Shared base styles for all three floating decals */
+.vectorEx,
+.vectorStar {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  background: transparent;
+}
+
+.vectorEx2,
+.vectorStar2 {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  background: transparent;
+}
+
+.vectorEx2 {
+  top: 10%;
+  left: 36%;
+  width: 6%;
+}
+
+.vectorStar2 {
+  bottom: 5%;
+  left: 5%;
+  width: 10%;
+}
+
+/* 4. Yellow burst/exclamation lines (Top-Right outside the oval) */
+.vectorEx {
+  top: -7%;
+  right: 5%;
+  width: 17%;
+}
+
+/* 5. Yellow spiky star (Bottom-Left overlap) */
+.vectorStar {
+  bottom: -2%;
+  left: -3%;
+  width: 29%;
+}
+.heroInfoTextButton {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.heroTextOne {
+  font-weight: var(--font-bold);
+  color: var(--light-gray);
+}
+
+.heroTextThree {
+  font-weight: var(--font-bold);
+  font-size: var(--med-font);
+  color: var(--light-gray);
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  font-weight: var(--font-bold);
+  font-size: var(--button-font);
+  transition: all 300ms ease;
+  padding: 0.75rem;
+  border-radius: 2rem;
+  border: var(--near-black) 0.1rem solid;
+}
+
+.btn-color-1,
+.btn-color-2 {
+  width: fit-content;
+  height: fit-content;
+}
+
+.btn-color-1 {
+  border: var(--main-blue) 0.1rem solid;
+  background-color: var(--main-blue);
+  color: var(--white);
+}
+
+.btn-color-1:hover {
+  border: var(--main-blue) 0.1rem solid;
+  background-color: var(--white);
+  color: var(--main-blue);
+}
+
+.btn-color-2 {
+  border: var(--near-black) 0.1rem solid;
+}
+
+.btn-color-2:hover {
+  border: var(--near-black) 0.1rem solid;
+  background-color: var(--near-black);
+  color: var(--white);
+}
+
+/*PROJECTS*/
+#projects {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-block: 12vh;
+  gap: 3rem;
+}
+
+.projectsTinyHeading {
+  text-align: center;
+}
+
+.aawcCard:hover,
+.britannicaCard:hover {
+  transform: scale(1.05);
+  transition: all 300ms ease-in-out;
+}
+
+.aawcPCTxt {
+  gap: 2rem;
+}
+
+.projectCards {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.projectCards > div {
+  flex: 1; /* Forces both divs to take up an equal 50% share */
+}
+
+.project-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block; /* Removes the tiny gap beneath inline images */
+  cursor: pointer; /* Shows a hand cursor since the image is clickable */
+}
+
+.proimgHeader {
+  font-size: 1.5rem;
+  line-height: 4rem;
+  font-weight: var(--font-medium);
+}
+
+.proimgText {
+  font-size: 1.1rem;
+  font-weight: var(--font-regular);
+  line-height: 1.75rem;
+}
+
+/*ABOUT*/
+#about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.aboutFrame {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.about-pic {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.aboutTextFrame {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.abouth1 {
+  color: var(--main-blue);
+}
+
+/*PORTFOLIO*/
+
+/*CASE STUDIES*/
+#caseStudies {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.csTinyHeading {
+  text-align: center;
+}
+
+#digitalArt {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.cabText {
+  font-weight: var(--font-bold);
+}
+
+.cabGD {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cabGD > div {
+  flex: 1; /* Forces both divs to take up an equal 50% share */
+}
+
+.cabGDPicContainer > div {
+  flex: 1;
+}
+
+.cabGDPicContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.cabGDPicContainer p {
+  text-align: center;
+  padding: 0.5rem 0rem;
+}
+
+.gdPic {
+  width: 100%;
+  height: auto;
+}
+
+.vscmtext2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.vscmtext2 p {
+  text-align: left;
+}
+
+/*RESUME*/
+
+#resume {
+  display: flex;
+  flex-direction: column;
+  margin-block: 2rem;
+  text-align: center;
+  gap: 1rem;
+  width: 70%;
+}
+
+#resume h1,
+h2 {
+  color: var(--main-blue);
+}
+
+#resume h2 {
+  font-size: 3rem;
+}
+
+#resume p {
+  text-align: left;
+  font-size: 1.1rem;
+}
+
+.list {
+  margin-bottom: 2rem;
+}
+
+.b1 {
+  margin-bottom: 2rem;
+}
+.resumeDates {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+ul {
+  text-align: left;
+  width: 90%;
+  margin-inline: auto;
+}
+
+li {
+  font-size: 1.1rem;
+}
+
+.resume-title {
+  font-size: 4rem;
+}
+
+.bold {
+  font-weight: var(--font-bold);
+}
+
+.btnResume {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-bold);
+  border: var(--near-black) 0.1rem solid;
+  color: var(--near-black);
+  padding: 0.75rem 1rem;
+  border-radius: 100px;
+  margin-block: 1.5rem;
+}
+
+.btnResume:hover {
+  border: var(--near-black) 0.1rem solid;
+  background-color: var(--near-black);
+  color: var(--white);
+  cursor: pointer;
+}
+
+.skillsRow {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.skillsRow > div {
+  max-width: 100%;
+  flex: 1;
+}
+
+/* PROJ 1*/
+#overview-1 {
+  margin-bottom: 1rem;
+}
+
+#overview-2 {
+  margin-bottom: 1rem;
+}
+
+#overview-3 {
+  margin-bottom: 1rem;
+}
+
+#overview-67 {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+#overview-8 {
+  margin-top: 1rem;
+}
+#overview-81 {
+  margin-top: 1rem;
+}
+#overview-67 {
+  margin-top: 1rem;
+}
+#overview-61 {
+  margin-top: 1rem;
+}
+
+.project-photos {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.initial-research-pic {
+  width: 100%; /* Set your uniform width */
+  height: 100%; /* Set your uniform height */
+  object-fit: cover; /* Preserves aspect ratio by cropping */
+  object-position: center; /* Keeps the center of the photo focused */
+}
+
+.BMC-research-pic {
+  width: 100%; /* Set your uniform width */
+  height: 100%; /* Set your uniform height */
+  object-fit: cover; /* Preserves aspect ratio by cropping */
+  object-position: center; /* Keeps the center of the photo focused */
+}
+
+.custom-line {
+  border: 0; /* Remove default browser styling */
+  border-top: 2px solid #333; /* Line thickness, style, and color */
+  width: 100%; /* Length of the line */
+  margin: 20px auto; /* Spacing above/below, centers the line */
+}
+.big-frame-1 {
+  margin-block: 2rem;
+}
+
+/*FOOTER*/
+
+footer {
+  display: flex;
+  padding: 2rem 0;
+  flex-direction: row;
+  justify-content: space-between;
+  height: fit-content;
+  width: 70%;
+  margin-inline: auto;
+}
+
+.footerLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+  gap: 0.5rem;
+}
+
+.footerRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  gap: 1rem;
+  margin-block: 0.25rem;
+}
+
+.pHeading {
+  font-weight: var(--font-bold);
+  padding-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.footerLeftSmallP {
+  font-size: 1rem;
+  padding-bottom: 0.2rem;
+}
+
+.nav-links-footer {
+  display: flex;
+  justify-content: left;
+  gap: 2rem;
+  margin-inline: 0;
+  margin-block: 0.75rem;
+  list-style: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-regular);
+  color: var(--black);
+  font-size: 1rem;
+}
+
+.githubFooter {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tinyFooterImg {
+  height: 6vh;
+  width: auto;
+}
+
+.footerTinySvgText {
+  font-size: 1rem;
+}

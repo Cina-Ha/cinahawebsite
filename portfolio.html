@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg" href="svgs/blueWebsiteLogoClear.svg" />
+    <title>Cina Ha | UI/UX Designer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="desktop-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+        </a>
+        <div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html" class="current">Portfolio</a></li>
+            <li><a href="resume.html">Resume</a></li>
+          </ul>
+        </div>
+      </nav>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li>
+              <a href="index.html" onclick="toggleMenu()">Home</a>
+            </li>
+            <li>
+              <a href="about.html" onclick="toggleMenu()">About</a>
+            </li>
+            <li>
+              <a href="portfolio.html" onclick="toggleMenu()">Portfolio</a>
+            </li>
+            <li>
+              <a href="resume.html" onclick="toggleMenu()">Resume</a>
+            </li>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section id="caseStudies">
+      <div class="csTinyHeading">
+        <p>Browse My Recent</p>
+        <h2>Case Studies</h2>
+      </div>
+      <div class="projectCards">
+        <div class="aawcCard">
+          <img
+            src="images/aawcLogoProjectCard.jpg"
+            alt="Asian American Women's Coalition Case Study Picture With Website Redesign and a Girl Hugging AAWC Rep"
+            class="project-img"
+            onclick="location.href = 'project1.html'"
+          />
+          <div class="aawcPCTxt">
+            <p class="proimgHeader">Asian American Women's Coalition</p>
+            <p class="proimgText">
+              A redesign of a native Philadelphia non-profit website on three
+              interfaces through deep, meaningful UX research.
+            </p>
+          </div>
+        </div>
+        <div class="britannicaCard">
+          <img
+            src="images/britannicaLogoProjectCard.jpg"
+            alt="Logo of Britannica Dakr Blue"
+            class="project-img"
+            onclick="location.href = 'project2.html'"
+          />
+          <div class="aawcPCTxt">
+            <p class="proimgHeader">Britannica HCI Research & Wireframing</p>
+            <p class="proimgText">
+              A wireframe project involving intricate research to improve user
+              experience through key HCI principles.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="digitalArt">
+      <div class="csTinyHeading">
+        <p>Look Through My</p>
+        <h2>Graphic Designs</h2>
+      </div>
+      <div class="cabGD">
+        <p class="cabText">Drexel Campus Activities Board Graphic Designer</p>
+        <div class="cabGDPicContainer">
+          <div>
+            <img
+              src="images/GDspringScrapBook.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p>Spring Scrapbook Cafe</p>
+          </div>
+          <div>
+            <img
+              src="images/GDfeltPennants.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p>Felt Pennants Dorm Decor</p>
+          </div>
+          <div>
+            <img
+              src="images/GDinternationalBagCharms.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p>International Bag Charms</p>
+          </div>
+          <div>
+            <img
+              src="images/GDjellycatBingo.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p>Jellycat Bingo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cabGD">
+        <p class="cabText">Drexel Visual Communications 230: VSCM 230</p>
+        <div class="cabGDPicContainer">
+          <div>
+            <img
+              src="images/Ha_C_FinalReductiveObjectPoster_page-0001.jpg"
+              alt="Profile picture"
+              class="gdPic"
+            />
+          </div>
+          <div>
+            <img
+              src="images/Ha_C_FinalObjectPoster_page-0001.jpg"
+              alt="Profile picture"
+              class="gdPic"
+            />
+          </div>
+          <div class="vscmtext2">
+            <p><b>Object Drawing Posters</b></p>
+            <p>
+              These two posters are highly reductive, contrasting,
+              object-drawing posters that I created in VSCM 230. I wanted these
+              two posters to be a series of sorts. The series would show the
+              tape holders falling from the sky, almost like it's falling
+              through a looping hole.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+        <div>
+          <ul class="nav-links-footer">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="resume.html">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footerRight">
+        <a href="mailto:cinahasts@gmail.com" class="footerRightIconFooter">
+          <img src="svgs/BlueEmail.png" alt="" class="tinyFooterImg" />
+          <span class="footerTinySvgText">cinahasts@gmail.com</span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/cina-ha-b302763a6/"
+          class="footerRightIconFooter"
+        >
+          <img src="svgs/BlueLinkedIn.png" alt="" class="tinyFooterImg" />
+          <span class="footerTinySvgText">LinkedIn/cina-ha</span>
+        </a>
+        <a href="https://github.com/Cina-Ha" class="footerRightIconFooter">
+          <img src="svgs/BlueGitHub.png" alt="" class="tinyFooterImg" />
+          <span class="footerTinySvgText">GitHub/Cina-Ha</span>
+        </a>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>

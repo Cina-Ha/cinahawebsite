@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg" href="svgs/blueWebsiteLogoClear.svg" />
+    <title>Cina Ha | About Me</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="desktop-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+        </a>
+        <div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="current">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="resume.html">Resume</a></li>
+          </ul>
+        </div>
+      </nav>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li>
+              <a href="index.html" onclick="toggleMenu()">Home</a>
+            </li>
+            <li>
+              <a href="about.html" onclick="toggleMenu()">About</a>
+            </li>
+            <li>
+              <a href="portfolio.html" onclick="toggleMenu()">Portfolio</a>
+            </li>
+            <li>
+              <a href="resume.html" onclick="toggleMenu()">Resume</a>
+            </li>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section id="about">
+      <div class="aboutFrame">
+        <div>
+          <img
+            src="images/gwangjuRedPfp.jpeg"
+            alt="DigiCam picture of Cina Ha in red top, white skirt, with baseball stadium behind her in Gwangju, South Korea."
+            class="about-pic"
+          />
+          <img class="vectorEx2" src="svgs/Exclamation SVG.svg" />
+          <img class="vectorStar2" src="svgs/Star_SVG-removebg-preview.png" />
+        </div>
+        <div class="aboutTextFrame">
+          <h1 class="abouth1">About Me</h1>
+          <p class="aboutMeText">
+            As a UI/UX Designer and Front End Developer, I want to focus on
+            creating engaging, accessible and user-focused that is supported by
+            UX research, design principles, and HCI principles.
+          </p>
+          <p class="aboutMeText">
+            I was born in Ho Chi Minh City, Vietnam, and was raised in North
+            Philly! I am of Cantonese descent and speak Cantonese fluently. I
+            speak English, Cantonese, and Spanish, and I'm learning Korean and
+            Mandarin.
+          </p>
+          <p class="aboutMeText">
+            In my free time, I love traveling, playing the violin, and gaming! I
+            have been to <b>seven</b> countries: Vietnam, France, Canada, South
+            Korea, China, Hong Kong, and Taiwan! I'm a self-taught violinist and
+            play with Drexel University's Symphony Orchestra. My favorite games
+            are League of Legends, Minecraft, and WildRift.
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+        <div>
+          <ul class="nav-links-footer">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="resume.html">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footerRight">
+        <a href="mailto:cinahasts@gmail.com" class="footerRightIconFooter">
+          <img src="svgs/BlueEmail.png" alt="" class="tinyFooterImg" />
+          <span class="footerTinySvgText">cinahasts@gmail.com</span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/cina-ha-b302763a6/"
+          class="footerRightIconFooter"
+        >
+          <img src="svgs/BlueLinkedIn.png" alt="" class="tinyFooterImg" />
+          <span class="footerTinySvgText">LinkedIn/cina-ha</span>
+        </a>
+        <a href="https://github.com/Cina-Ha" class="footerRightIconFooter">
+          <img src="svgs/BlueGitHub.png" alt="" class="tinyFooterImg" />
+          <span class="footerTinySvgText">GitHub/Cina-Ha</span>
+        </a>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
