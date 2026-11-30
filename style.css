@@ -569,6 +569,7 @@ h2 {
 
 #resume h2 {
   font-size: 3rem;
+  margin-block: 2rem;
 }
 
 #resume p {
