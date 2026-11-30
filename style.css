@@ -95,7 +95,7 @@ h2 {
 }
 
 .smallPText {
-  font-size: 0.9rem;
+  font-size: 1.1rem;
 }
 
 ol {
@@ -130,7 +130,7 @@ nav,
 nav {
   justify-content: space-between;
   align-items: center;
-  height: 12vh;
+  height: 17vh;
   width: 70%;
   margin-inline: auto;
 }
@@ -148,8 +148,13 @@ nav a.current {
   color: var(--black);
 }
 
+.nav-links li {
+  font-size: 1.5rem;
+}
+
 a {
-  display: inline-block; /* Enables transform: scale() */
+  display: flex; /* Enables transform: scale() */
+  justify-content: center;
   transition:
     transform 0.3s ease,
     color 0.5s ease; /* Smooth animation */
@@ -179,7 +184,7 @@ a:hover {
 }
 
 .logo-img {
-  height: 6vh; /* Set an explicit height (or width) */
+  height: 7vh; /* Set an explicit height (or width) */
   width: fit-content; /* Maintains aspect ratio */
 }
 
@@ -556,7 +561,6 @@ a:hover {
 #resume {
   display: flex;
   flex-direction: column;
-  margin-block: 2rem;
   text-align: center;
   gap: 1rem;
   width: 80%;
@@ -588,6 +592,7 @@ h2 {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  align-content: left;
 }
 
 ul {
@@ -615,7 +620,8 @@ li {
   color: var(--near-black);
   padding: 0.75rem 1rem;
   border-radius: 100px;
-  margin-block: 1.5rem;
+  margin-top: 1.5rem;
+  width: auto;
 }
 
 .btnResume:hover {
@@ -731,11 +737,11 @@ footer {
 .pHeading {
   font-weight: var(--font-bold);
   padding-bottom: 0.5rem;
-  font-size: 1rem;
+  font-size: 1.1rem;
 }
 
 .footerLeftSmallP {
-  font-size: 1rem;
+  font-size: 1.1rem;
   padding-bottom: 0.2rem;
 }
 
