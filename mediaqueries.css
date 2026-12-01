@@ -79,8 +79,7 @@
   }
 
   #projects {
-    display: flex;
-    flex-direction: column;
+    display: fction: column;
     justify-content: center;
     text-align: center;
   }
@@ -91,9 +90,8 @@
     gap: 1rem;
   }
 
-  #resumedtes {
-    font-weight: 600;
-  }
+  #resumed il {
+font  }
 
   .proimgHeader {
     line-height: 2rem;
@@ -159,4 +157,3 @@
     gap: 0.5rem;
     margin-block: 2rem;
   }
-}
