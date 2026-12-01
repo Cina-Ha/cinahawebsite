@@ -171,7 +171,7 @@ a:hover {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  gap: 1rem;
+  gap: 1vh;
   width: fit-content;
 }
 
@@ -184,7 +184,7 @@ a:hover {
 }
 
 .logo-img {
-  height: 7vh; /* Set an explicit height (or width) */
+  height: 5vh; /* Set an explicit height (or width) */
   width: fit-content; /* Maintains aspect ratio */
 }
 
@@ -202,7 +202,7 @@ a:hover {
 /* HAMBURGER MENU */
 #hamburger-nav {
   display: none; /* Switched to display: flex in your mobile media query */
-  justify-content: space-between; /* Pushes logo left and hamburger icon right */
+  justify-content: space-between;
   height: 15vh;
   width: 80%;
   margin-inline: auto;
