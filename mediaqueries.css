@@ -39,6 +39,7 @@
   }
   #hamburger-nav {
     display: flex;
+    justify-content: space-between;
     height: 14vh;
   }
   #experience,
