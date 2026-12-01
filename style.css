@@ -243,7 +243,8 @@ a:hover {
 }
 
 .menu-links.open {
-  max-height: 300px;
+  max-height: 50vh;
+  position: fixed;
 }
 
 .menu-links li {
@@ -319,7 +320,7 @@ a:hover {
 .vectorEx2 {
   top: 10%;
   left: 36%;
-  width: 40%;
+  width: 7%;
 }
 
 .vectorStar2 {
@@ -330,9 +331,10 @@ a:hover {
 
 /* 4. Yellow burst/exclamation lines (Top-Right outside the oval) */
 .vectorEx {
-  top: -7%;
+  top: -19%;
   right: 5%;
-  width: 17%;
+  width: 25%;
+  rotate: -10deg;
 }
 
 /* 5. Yellow spiky star (Bottom-Left overlap) */
@@ -341,6 +343,7 @@ a:hover {
   left: -3%;
   width: 29%;
 }
+
 .heroInfoTextButton {
   display: flex;
   flex-direction: column;
