@@ -151,6 +151,14 @@
   .skillsRow {
     display: flex;
     flex-direction: column;
+    gap: 1rem;
+  }
+  .b1 {
+    margin-bottom: 0rem;
+  }
+
+  #projects {
+    gap: 1rem;
   }
 
   .resumeDates {
@@ -168,5 +176,13 @@
 
   .logo-img {
     width: fit-content;
+  }
+
+  #projects {
+    margin-block: 1.5rem;
+  }
+
+  footer {
+    padding-block: 1rem;
   }
 }
